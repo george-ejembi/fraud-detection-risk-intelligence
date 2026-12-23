@@ -72,7 +72,7 @@ then download the files into `data/raw/`.
 
 - [x] Phase 1: Repository setup
 - [x] Phase 2: Project structure
-- [ ] Phase 3: Dependencies
+- [x] Phase 3: Dependencies
 - [ ] Phase 4: Data and EDA
 - [ ] Phase 5: Feature engineering and modeling
 - [ ] Phase 6: Evaluation and explainability

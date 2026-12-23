@@ -1,0 +1,10 @@
+-r requirements.txt
+ruff==0.17.6
+black==26.12.0
+pytest==9.2.0
+pytest-cov==7.1.0
+pre-commit==4.7.0
+httpx==0.29.0
+jupyterlab==4.6.7
+ipykernel==7.4.0
+kaggle==2.2.5

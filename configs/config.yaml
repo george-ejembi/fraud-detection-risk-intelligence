@@ -1,0 +1,33 @@
+seed: 42
+
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  models: models
+  reports: reports
+  figures: reports/figures
+
+data:
+  transaction_file: train_transaction.csv
+  identity_file: train_identity.csv
+  id_column: TransactionID
+  time_column: TransactionDT
+  target_column: isFraud
+  join: left   # keep transactions that have no identity record
+
+split:
+  method: chronological
+  train: 0.70
+  validation: 0.15   # tuning and threshold selection
+  test: 0.15         # latest data, used for final evaluation
+
+cv:
+  method: time_series
+  n_splits: 5
+
+targets:
+  precision: 0.85
+  recall: 0.80
+  f1: 0.82
+  latency_ms: 200
